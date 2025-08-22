@@ -1,0 +1,11 @@
+.btn2 {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color:rgb(96, 91, 91);
+  color: white;
+  cursor: pointer;
+}
+.btn2:hover {
+  background-color: rgb(31, 30, 30);
+}
